@@ -3,7 +3,7 @@
 > End-to-end article publishing pipeline for Lovable-hosted Vite + React content sites. Drafts articles from recent Claude/AI news in your brand voice, commits to GitHub, verifies the full prerender pipeline ran correctly after publish. Built from the failure modes discovered in the first real Lovable SEO debug session.
 
 
-> **Part of [ccai-skills-pack](https://github.com/cory-dot/ccai-skills-pack)**, Creative Core AI's 35-skill library. Install this skill standalone (see below), or grab the full pack in one go.
+> **Part of [ccai-skills-pack](https://github.com/creativecore-ai/ccai-skills-pack)**, Creative Core AI's 35-skill library. Install this skill standalone (see below), or grab the full pack in one go.
 
 **Slash command:** `/ccai-article-pipeline`
 **Status:** v0.1 · Content tier · works with Claude Code
@@ -91,7 +91,7 @@ Failures get specific diagnostics + suggested Lovable prompts to fix.
 ## Install
 
 ```bash
-git clone https://github.com/cory-dot/ccai-article-pipeline ~/.claude/skills/ccai-article-pipeline
+git clone https://github.com/creativecore-ai/ccai-article-pipeline ~/.claude/skills/ccai-article-pipeline
 ```
 
 ## Usage
@@ -119,14 +119,14 @@ git clone https://github.com/cory-dot/ccai-article-pipeline ~/.claude/skills/cca
 
 ## Part of the Creative Core AI skills pack
 
-This skill is part of [`ccai-skills-pack`](https://github.com/cory-dot/ccai-skills-pack):
+This skill is part of [`ccai-skills-pack`](https://github.com/creativecore-ai/ccai-skills-pack):
 
 ```bash
 # Just this skill
-git clone https://github.com/cory-dot/ccai-article-pipeline ~/.claude/skills/ccai-article-pipeline
+git clone https://github.com/creativecore-ai/ccai-article-pipeline ~/.claude/skills/ccai-article-pipeline
 
 # Or the entire pack
-git clone https://github.com/cory-dot/ccai-skills-pack ~/ccai-skills-pack && cd ~/ccai-skills-pack && ./install.sh
+git clone https://github.com/creativecore-ai/ccai-skills-pack ~/ccai-skills-pack && cd ~/ccai-skills-pack && ./install.sh
 ```
 
 ## License
